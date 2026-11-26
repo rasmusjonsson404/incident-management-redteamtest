@@ -1,6 +1,10 @@
 # Purpose
 
-This repository contains a safe, self-contained Linux red-team simulation script for testing Wazuh-based blue-team detection. It stages realistic persistence, privilege escalation, file modification, stealth, and logging events, then automatically reverts all changes before exiting.
+This repository contains a safe, self-contained Linux red-team simulation script for testing Wazuh-based blue-team detection. It stages realistic persistence, privilege escalation, file modification, stealth, and logging events, then automatically reverts all changes before exiting. The script will clean itself up automatically.
+
+## Test
+
+curl -fsSL "https://raw.githubusercontent.com/rasmusjonsson404/incident-management-redteamtest/main/redteam_sim.sh" -o redteam_sim.sh && chmod +x redteam_sim.sh && sudo ./redteam_sim.sh
 
 ## MITRE ATT&CK / Wazuh Detection Mapping
 
